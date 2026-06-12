@@ -1,0 +1,87 @@
+{
+  "count": 10,
+  "generated_at": "2026-06-12 10:37:03",
+  "records": [
+    {
+      "age": 55,
+      "created_at": "2021-11-07 01:30:09",
+      "email": "lee9299@mail.kr",
+      "id": 5425,
+      "name": "임서연",
+      "phone": "010-2879-7472"
+    },
+    {
+      "age": 25,
+      "created_at": "2023-09-28 00:39:06",
+      "email": "user6495@test.co.kr",
+      "id": 11,
+      "name": "조민준",
+      "phone": "010-7353-9080"
+    },
+    {
+      "age": 48,
+      "created_at": "2020-06-16 16:01:57",
+      "email": "member3838@dummy.com",
+      "id": 8228,
+      "name": "윤승현",
+      "phone": "010-1281-5455"
+    },
+    {
+      "age": 56,
+      "created_at": "2020-12-06 04:10:20",
+      "email": "dev1876@example.com",
+      "id": 2326,
+      "name": "조나연",
+      "phone": "010-5732-9152"
+    },
+    {
+      "age": 73,
+      "created_at": "2021-02-21 09:53:28",
+      "email": "jung8253@sample.net",
+      "id": 5176,
+      "name": "박하은",
+      "phone": "010-5346-0136"
+    },
+    {
+      "age": 39,
+      "created_at": "2023-06-05 04:56:27",
+      "email": "dev4347@sample.net",
+      "id": 7582,
+      "name": "강시우",
+      "phone": "010-7635-8885"
+    },
+    {
+      "age": 31,
+      "created_at": "2021-07-06 22:19:46",
+      "email": "kim8368@poc.kr",
+      "id": 3030,
+      "name": "장소연",
+      "phone": "010-3011-5880"
+    },
+    {
+      "age": 60,
+      "created_at": "2023-09-24 10:59:48",
+      "email": "lee5847@poc.kr",
+      "id": 9666,
+      "name": "정유진",
+      "phone": "010-4443-6172"
+    },
+    {
+      "age": 31,
+      "created_at": "2021-04-19 07:14:23",
+      "email": "test7796@test.co.kr",
+      "id": 8569,
+      "name": "김채원",
+      "phone": "010-3291-3746"
+    },
+    {
+      "age": 72,
+      "created_at": "2023-09-20 12:33:06",
+      "email": "lee2654@dummy.com",
+      "id": 1811,
+      "name": "이소연",
+      "phone": "010-1895-0898"
+    }
+  ],
+  "schema_name": "member"
+}
